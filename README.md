@@ -21,7 +21,6 @@
 <h1 align="center">✦ GABRIELA SANTOS ✦</h1>
 
 <p align="center">
-  <sub><b>Full Stack Developer · Machine Learning</b></sub>
 </p>
 
 <p align="center">
