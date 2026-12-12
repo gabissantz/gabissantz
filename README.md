@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="patinha.gif" alt="GIF de uma patinha" />
+<img width="100%" src="gatinho.gif" alt="GIF de um gatinho" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=EC6A9C&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+seja+bem-vindo(a)!;Eu+sou+a+Gabriela+Santos;Estudante+de+Engenharia+de+Software;Apaixonada+por+front-end" alt="Olá, seja bem-vindo(a)! Eu sou a Gabriela Santos" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=EC6A9C&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+seja+bem-vindo(a)!;Eu+sou+a+Gabriela+Santos;Estudante+de+Engenharia+de+Software" alt="Olá, seja bem-vindo(a)! Eu sou a Gabriela Santos" />
 
 ![Local](https://img.shields.io/badge/BRAS%C3%8DLIA%2C_DF-FFF0F5?style=for-the-badge)
 ![Curso](https://img.shields.io/badge/UCB-ENG._DE_SOFTWARE-FFF0F5?style=for-the-badge&labelColor=EC6A9C)
