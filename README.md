@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="350" src="gatinho.gif" alt="GIF de um gatinho" />
+<img width="100%" src="banner-gatinho.gif" alt="Banner com um gatinho" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=EC6A9C&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+seja+bem-vindo(a)!;Eu+sou+a+Gabriela+Santos;Estudante+de+Engenharia+de+Software" alt="Olá, seja bem-vindo(a)! Eu sou a Gabriela Santos" />
 
