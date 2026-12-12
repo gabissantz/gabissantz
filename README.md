@@ -32,6 +32,7 @@ Olá! Sou **Gabriela Santos**, estudante de **Engenharia de Software** na **Univ
 |---|---|:-:|
 | [**petControl**](https://github.com/Kerolainy-sc/petControl) | Projeto base de um pet shop. | `C` |
 | [**cantinaWhatyouWant**](https://github.com/Kerolainy-sc/cantinaWhatyouWant) | Registro de pedidos, controle de quantidades e cálculo automático de descontos. | `C` |
+| [**Concessionária**](https://github.com/gabissantz/Sistema_Concessionaria) | Simulador de financiamento de carros e motos, com análise de aprovação. | `C` |
 
 ## ♡ Estatísticas
 
