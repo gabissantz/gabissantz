@@ -20,7 +20,6 @@ Olá! Sou **Gabriela Santos**, estudante de **Engenharia de Software** na **Univ
 | **Formação** | Bacharelado em Engenharia de Software, UCB |
 | **Localização** | Brasília, DF |
 | **Áreas de interesse** | Front-end, UI/UX, desenvolvimento web, banco de dados e cibersegurança |
-| **Objetivo** | Atuar em TI criando interfaces bonitas, acessíveis e seguras |
 
 ## ♡ Tecnologias
 
