@@ -1,64 +1,42 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:f472b6&height=120&section=header" />
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="avatar.png" width="110" />
-    </td>
-    <td>
-<pre>
- _  _  ___  _     _      ___     __      __  ___   ___  _     ___  
-| || || __|| |   | |    / _ \    \ \    / / / _ \ | _ \| |   |   \ 
-| __ || _| | |__ | |__ | (_) |    \ \/\/ / | (_) ||   /| |__ | |) |
-|_||_||___||____||____| \___/      \_/\_/   \___/ |_|_\|____||___/ 
-</pre>
-    </td>
-  </tr>
-</table>
+<div align="center">
 
-<p align="center">
+<img width="100%" src="patinha.gif" alt="GIF de uma patinha" />
 
-</p>
-<h1 align="center">✦ GABRIELA SANTOS ✦</h1>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=EC6A9C&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+seja+bem-vindo(a)!;Eu+sou+a+Gabriela+Santos;Estudante+de+Engenharia+de+Software;Apaixonada+por+front-end" alt="Olá, seja bem-vindo(a)! Eu sou a Gabriela Santos" />
 
-<p align="center">
-</p>
+![Local](https://img.shields.io/badge/BRAS%C3%8DLIA%2C_DF-FFF0F5?style=for-the-badge)
+![Curso](https://img.shields.io/badge/UCB-ENG._DE_SOFTWARE-FFF0F5?style=for-the-badge&labelColor=EC6A9C)
 
-<p align="center">
-  <a href="https://github.com/SEU_USER">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=F472B6&background=0D111700&center=true&vCenter=true&width=435&lines=%3E+system+online+%E2%80%94+welcome_;%3E+loading+projects...;%3E+let's+build+something." alt="typing" />
-  </a>
-</p>
+## ♡ Sobre mim
 
-<hr>
+</div>
 
-## whoami
+Olá! Sou **Gabriela Santos**, estudante de **Engenharia de Software** na **Universidade Católica de Brasília (UCB)**. Tenho interesse em **front-end**, design de interfaces (UI/UX), desenvolvimento web, banco de dados e cibersegurança.
 
-Sou Gabriela, estudante de Engenharia de Software. Gosto de ser criativa e tento levar isso para o código sempre que possível. Tenho uma paixão muito grande por design.
-Ultimamente tenho focado em aprender uma linguagem de cada vez, mas não resisto a me aventurar em outras de vez em quando. Gosto de me desafiar no dia a dia.
-<hr>
+<div align="center">
 
-## 🛠 stack
+| Campo | Informações |
+|---|---|
+| **Formação** | Bacharelado em Engenharia de Software, UCB |
+| **Localização** | Brasília, DF |
+| **Áreas de interesse** | Front-end, UI/UX, desenvolvimento web, banco de dados e cibersegurança |
+| **Objetivo** | Atuar em TI criando interfaces bonitas, acessíveis e seguras |
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,figma,git,github,vscode&theme=dark" />
-</p>
+## ♡ Tecnologias
 
-<hr>
+<img src="https://skillicons.dev/icons?i=c,python,mysql,git,github,vscode,arduino&theme=light" alt="C, Python, MySQL, Git, GitHub, VS Code e Arduino" />
 
-## 📊 stats
+## ♡ Projetos em destaque
 
-<p align="center">
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=gabissantz&background=0d1117&ring=f472b6&fire=f472b6&currStreakLabel=f472b6&currStreakNum=ffffff&sideNums=ffffff&sideLabels=f472b6&dates=8b949e&stroke=30363d&hide_border=true" />
-</p>
+| Projeto | Descrição | Tecnologia |
+|---|---|:-:|
+| [**petControl**](https://github.com/Kerolainy-sc/petControl) | Projeto base de um pet shop. | `C` |
+| [**cantinaWhatyouWant**](https://github.com/Kerolainy-sc/cantinaWhatyouWant) | Registro de pedidos, controle de quantidades e cálculo automático de descontos. | `C` |
 
-<hr>
+## ♡ Estatísticas
 
-<p align="center">
-  <sub>📍 Brasília, Brasil &nbsp;·&nbsp; ✉️ campelomariagabriela@gmail.com</sub>
-</p>
+<img src="https://streak-stats.demolab.com?user=gabissantz&background=FFF0F5&border=F7A8C4&ring=F48FB1&fire=EC6A9C&currStreakNum=D6457A&sideNums=D6457A&currStreakLabel=D6457A&sideLabels=7A4A5C&dates=A87086" alt="Estatísticas do GitHub" />
 
-<p align="center">
-  <a href="mailto:campelomariagabriela@gmail.com"><img src="https://img.shields.io/badge/Email-f472b6?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFF0F5,50:F48FB1,100:FFF0F5&height=100&section=footer" alt="" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f472b6,100:0d1117&height=120&section=footer&reversal=true" />
+</div>
